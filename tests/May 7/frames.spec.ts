@@ -54,7 +54,7 @@ test('Nestedframes', async ({page})=>{
     await page.waitForTimeout(2000);
 })
 
-test.only('Switch between frames', async ({page})=>{
+test('Switch between frames', async ({page})=>{
     await page.goto("https://letcode.in/frame");
     const allframes = page.frames(); //returns an array
     console.log("No. of frames: " + allframes.length)

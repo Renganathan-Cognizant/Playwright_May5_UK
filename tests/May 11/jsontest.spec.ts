@@ -24,7 +24,7 @@ test('json test 1',async({page})=>{
 //fs.readFileSync(filepath, encoding))
 const data1 = JSON.parse(fs.readFileSync(path.join(__dirname,"../../TestData/recruitmentdata.json"),'utf-8'))
 for(const dt of data1){
-    test.only(`json test No: ${dt.ID}`, async ({page})=>{
+    test(`json test No: ${dt.ID}`, async ({page})=>{
         await page.goto("https://opensource-demo.orangehrmlive.com/")
         await page.getByPlaceholder("Username").fill(data.username)
         await page.getByPlaceholder("Password").fill(data.password) //this is from import statement
